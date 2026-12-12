@@ -39,7 +39,7 @@ h2{font-size:clamp(36px,4.5vw,58px)}
 .demo-controls{align-items:center;justify-content:space-between;gap:12px;color:var(--muted);font-size:12px;margin-top:10px;padding-inline:3px}
 .arrows{display:flex;gap:8px}
 .arrows button{display:grid;place-items:center;min-width:44px;min-height:44px;background:#30372c;border:1px solid #495142;color:var(--paper);border-radius:10px;font-size:20px;line-height:1;cursor:pointer}
-.arrows button:disabled{color:#899084;cursor:default}
+.arrows button:disabled,.arrows button[aria-disabled="true"]{color:#899084;cursor:default}
 [hidden]{display:none!important}
 .workflow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.65fr);gap:clamp(30px,8vw,100px);align-items:center;border-top:1px solid var(--line);padding-block:64px;scroll-margin-top:20px}
 .steps{list-style:none;margin:25px 0 0;padding:0}

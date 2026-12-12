@@ -11,8 +11,13 @@
     const narrow = mobile.matches && limit > 1;
     controls.hidden = !narrow;
     const atSecond = narrow && viewport.scrollLeft >= limit / 2;
-    previous.disabled = !atSecond;
-    next.disabled = atSecond;
+    // A native disabled button loses keyboard focus when the slide changes.
+    // Keep both controls in the tab order; aria-disabled exposes the boundary
+    // and the handlers below suppress unavailable actions.
+    previous.setAttribute('aria-disabled', String(!atSecond));
+    next.setAttribute('aria-disabled', String(atSecond));
+    previous.disabled = false;
+    next.disabled = false;
     const label = atSecond ? 'Slide 2 of 2' : 'Slide 1 of 2';
     if (position.textContent !== label) position.textContent = label;
   };
@@ -20,8 +25,12 @@
     left: end ? viewport.scrollWidth - viewport.clientWidth : 0,
     behavior: reduce.matches ? 'instant' : 'smooth'
   });
-  previous.addEventListener('click', () => jump(false));
-  next.addEventListener('click', () => jump(true));
+  previous.addEventListener('click', () => {
+    if (previous.getAttribute('aria-disabled') !== 'true') jump(false);
+  });
+  next.addEventListener('click', () => {
+    if (next.getAttribute('aria-disabled') !== 'true') jump(true);
+  });
   viewport.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update, { passive: true });
   update();
