@@ -1,10 +1,68 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Social Carousels — Privacy &amp; support</title>
-<style>
-:root{color-scheme:light dark;font-family:system-ui,-apple-system,sans-serif;line-height:1.65;background:#151916;color:#f5f0e3}
-main{max-width:720px;margin:auto;padding:40px 24px 64px}h1{font-family:Georgia,serif;font-size:clamp(2rem,6vw,3rem);line-height:1.12}
-h2{font-size:1.2rem;margin:0 0 .5rem}p{margin:0;color:#d5d5c9}section{border-top:1px solid #414741;padding:20px 0}
-.eyebrow{color:#d9f58c;font-weight:600;letter-spacing:.06em;font-size:.85rem}
-a{color:#d9f58c}nav{margin-bottom:36px}a:focus-visible{outline:2px solid #d9f58c;outline-offset:4px}</style></head><body><main><nav aria-label="Site navigation"><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></nav><p class="eyebrow">SOCIAL CAROUSELS</p><h1>Make it swipe.</h1>
-<section><h2>Seamless photo stories</h2><p>Social Carousels is an iPhone photo carousel editor with connected layouts, photo positioning, slide text, and reusable creative looks. Find help and learn how this app handles your data.</p></section><section><h2>Resources</h2><p><a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p></section></main></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Carousels — Make it swipe.</title>
+<meta name="description" content="Turn your iPhone photos into connected, swipeable stories. Explore an actual two-slide carousel sample from the Social Carousels preview.">
+<meta name="theme-color" content="#141714">
+<link rel="stylesheet" href="showcase.css">
+<script src="showcase.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="shell site-header">
+  <a class="brand" href="index.html" aria-current="page"><svg width="31" height="31" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="3" y="4" width="22" height="19" rx="3" transform="rotate(-10 3 4)" stroke="currentColor" stroke-width="2.4"/><rect x="8" y="9" width="22" height="19" rx="3" fill="#141714" stroke="currentColor" stroke-width="2.4"/></svg><span>Social Carousels</span></a>
+  <nav aria-label="Site navigation"><a href="#how">How it works</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main id="main" class="shell">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow">PHOTO STORIES · IPHONE PREVIEW</p>
+      <h1 id="hero-title">Make it <br><em>swipe.</em></h1>
+      <p class="lead">One connected story.<br class="wide-break"> Not just a stack of photos.</p>
+      <p class="description">Choose up to 12 photos, find your look, and create a seamless carousel. Export your story in order, right from your iPhone.</p>
+      <a class="primary" href="#sample">Explore the sample <span aria-hidden="true">↓</span></a>
+      <p class="quiet">iPhone preview in development · No account required.</p>
+    </div>
+    <figure class="demo" id="sample" aria-labelledby="sample-title">
+      <div class="demo-heading"><div><p class="eyebrow">THE RIBBON LAYOUT</p><h2 id="sample-title">The slow hours</h2></div><span class="count">01 — 02</span></div>
+      <div class="slide-window" id="slide-window" tabindex="0" role="region" aria-label="Two-slide example carousel. Scroll horizontally on a narrow screen.">
+        <img class="sample-slide" src="assets/sample-1.webp" width="720" height="900" alt="Slide 1: Yosemite's granite cliffs, blue sky and a small waterfall photo; the landscape continues onto slide 2." fetchpriority="high">
+        <img class="sample-slide" src="assets/sample-2.webp" width="720" height="900" alt="Slide 2: The same mountain panorama continues, with the title The slow hours, caption A story, one frame at a time, and a river photo.">
+      </div>
+      <div class="demo-controls" hidden>
+        <span id="sample-position" role="status" aria-live="polite">Slide 1 of 2</span>
+        <div class="arrows"><button type="button" id="previous" aria-label="Previous sample slide" disabled>←</button><button type="button" id="next" aria-label="Next sample slide">→</button></div>
+      </div>
+      <figcaption>Two real slides exported by Social Carousels, optimized for this web preview. <span class="swipe-hint">Swipe to see the photo continue.</span> <span class="pair-hint">See how the photo continues across the join.</span></figcaption>
+    </figure>
+  </section>
+  <section id="how" class="workflow" aria-labelledby="how-title">
+    <div class="workflow-copy">
+      <p class="eyebrow">THE STUDIO</p>
+      <h2 id="how-title">Your photos.<br>Your story.</h2>
+      <p class="description">A connected canvas and numbered storyboard make the whole carousel visible before you share it.</p>
+      <ol class="steps">
+        <li><span class="step-number" aria-hidden="true">01</span><div><h3>Choose your photos.</h3><p>Start with up to 12 images. Keep the selection order and adjust crops or positions.</p></div></li>
+        <li><span class="step-number" aria-hidden="true">02</span><div><h3>Find your look.</h3><p>Explore Focus, Editorial, Ribbon and Gallery. Add slide text, adjust the canvas or reuse a saved creative look.</p></div></li>
+        <li><span class="step-number" aria-hidden="true">03</span><div><h3>Preview and export.</h3><p>Review each slide, then save numbered 1080 × 1350 JPEGs to Photos or Files. Keep independent saved carousel copies to return to later.</p></div></li>
+      </ol>
+    </div>
+    <figure class="studio">
+      <img src="assets/studio.webp" width="603" height="1311" alt="Actual Social Carousels preview showing a connected two-slide Yosemite story, storyboard, layout choices and Export button." loading="lazy" decoding="async">
+      <figcaption>Actual native preview capture, resized for the web.</figcaption>
+    </figure>
+  </section>
+  <section class="trust" aria-labelledby="trust-title">
+    <div><p class="eyebrow">YOUR PHOTOS STAY YOURS</p><h2 id="trust-title">Create on your device.</h2><p>Editing and composition analysis run on your iPhone. Your draft stays local, and you choose where to export.</p></div>
+    <div class="trust-links"><a href="privacy.html">Read the privacy policy <span aria-hidden="true">↗</span></a><a href="support.html">Get help with Social Carousels <span aria-hidden="true">↗</span></a></div>
+  </section>
+  <details class="credits">
+    <summary>Sample photography credits</summary>
+    <p>Public-domain Yosemite photographs by <a href="https://commons.wikimedia.org/wiki/File:Tunnel_view%2C_Yosemite.jpg">Ted Wakabayashi</a>, <a href="https://commons.wikimedia.org/wiki/File:Yosemite_falls.jpg">Gentry George / U.S. Fish and Wildlife Service</a>, and <a href="https://commons.wikimedia.org/wiki/File:Half_dome_from_sentinal_bridge_over_the_merced_river_in_Yosemite_park.jpg">Jon Sullivan</a>, via Wikimedia Commons. No endorsement implied.</p>
+  </details>
+</main>
+<footer class="shell footer"><span>Social Carousels</span><nav aria-label="Footer navigation"><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a></nav></footer>
+</body>
+</html>
